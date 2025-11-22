@@ -1,0 +1,29 @@
+h2 {
+  font-size: 2rem;
+  text-align: center;
+  color: black;
+  margin-top: 0.5rem;
+}
+.form-control {
+  display: flex;
+  justify-content: center;
+}
+.text-input {
+  flex-grow: 1;
+  padding: 5px 5px;
+  font-size: 18px;
+  border: solid 1px #eaeaea;
+  border-radius: 5px;
+}
+.text-input:focus {
+  outline: none;
+}
+.btn-submit{
+    background-color: hsl(204, 100%, 50%);
+    color: white;
+    border-radius: 5px;
+    border: transparent;
+    font-weight: bold;
+    cursor: pointer;
+    
+}
