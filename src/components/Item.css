@@ -8,11 +8,12 @@
   border-radius: 0.25rem;
 }
 .title {
+  font-size: 1.2rem;
   color: black;
   font-weight: bold;
 }
 .btn {
-  font-size: 0.9rem;
+  font-size: 1.2rem;
   cursor: pointer;
   margin-left: 0.8rem;
   color: black;

@@ -19,11 +19,12 @@ h2 {
   outline: none;
 }
 .btn-submit{
-    background-color: hsl(204, 100%, 50%);
+    background-color: hsl(204, 100%, 29%);
     color: white;
     border-radius: 5px;
     border: transparent;
     font-weight: bold;
     cursor: pointer;
+    margin-left: 5px;
     
 }
